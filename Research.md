@@ -6,5 +6,5 @@ The weather affects nearly everyone, every day. There are a number of weather we
 ### Football Stats Website
 Increased participation in Fantasy football and more recently the rise of sports betting has led to more and more people researching sport's stats.  A dedicated stats website would be a great tool for dedicated sports watchers and fantasy players.  This kind of site would be a one-stop shop for all the player statistics, matchup graphs, and team comparisons.  The NFL dedicated API Shield, https://api.nfl.com/docs/getting-started/index.html#shield, would be the source of all the needed data and has an extensive guide on retrieving the JSON data.
 
-### Bed and Breakfast Locator
-With the rise of AirBnB and other personal renting sites, classic Bed and Breakfasts have been left behind in the internet age.  With a dedicated locator of these BnBs, renters would find a more dedicated channel for finding actual professional hosts.  API will be from TripAdvisor (TA). Although TA allows only 1000 requests per 24 hours.
+### Marijuana Strain Explorer
+With the national legalisation of marijuana, and the opening of thousands of dispenseries worldwide, users may be intimidated or scared of either the side affects of some strains or may just want to learn more about the now legal substance. Our website will provide users with marijuana strain explanations, as well as the affects of the strains. The API will be from http://strains.evanbusse.com/, this will allow us to explore strains, embed, query etc on our own website. The queries are capped at 3600 per hour.
